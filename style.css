@@ -1,28 +1,36 @@
 * {
-    margin:0;
+    margin: 0;
     padding: 0;
     box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
 
 }
 
-body{
+
+
+body {
     font-family: Arial, Helvetica, sans-serif;
-    background-color: black;
     color: white;
 }
 
-header{
+header {
     display: flex;
+    flex-direction: row;
     justify-content: space-between;
     align-items: center;
     padding: 20px 60px;
     border-bottom: 1px solid #222;
-
+    background-color: black;
+    position: sticky;
+    width: 100%;
+    top: 0;
+    
 }
 
-nav{
+nav {
     display: flex;
     gap: 30px;
+
 }
 
 nav a {
@@ -31,7 +39,9 @@ nav a {
     font-weight: normal;
     transition: 0.3s;
 
+
 }
+
 nav a:hover {
     color: #4da3ff;
 }
@@ -43,19 +53,21 @@ header h2 {
 
 #inicio {
     padding: 20px;
-    max-width: 1000px;
+    max-width: 1300px;
     min-height: 40px;
-    display:flex;
+    display: flex;
     flex-direction: row;
     justify-content: space-between;
     align-items: center;
     margin: 0 auto;
-    gap:80px;
-   
+    gap: 80px;
+    background-color: black;
     
+
+
 }
 
-#inicio h1{
+#inicio h1 {
     margin: 30px 0;
     font-size: 50px;
     line-height: 1.1;
@@ -63,14 +75,14 @@ header h2 {
 
 }
 
-#inicio p{
+#inicio p {
     line-height: 1.6;
     max-width: 600px;
-    
+
 
 }
 
-#inicio button{
+#inicio button {
     background-color: black;
     color: white;
     border-radius: 50px;
@@ -78,21 +90,152 @@ header h2 {
     cursor: pointer;
 }
 
-#inicio button:hover{
+#inicio button:hover {
     background-color: rgb(20, 61, 114);
 }
 
-.intro{
+.intro {
     color: #4da3ff;
     font-size: 18px;
     font-weight: bold;
 }
-.foto img{
-    width:300px;
+
+.foto img {
+    width: 300px;
     border-radius: 20px;
     box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
 }
 
-#inicio h1 span{
+#inicio h1 span {
     color: #4da3ff;
+}
+
+main {
+    background-color: black;
+    
+   
+}
+
+#sobremim {
+    color: black;
+    display: flex;
+    flex-direction: row;
+    margin: 20px 10px;
+    padding: 30px;
+    gap: 30px;
+    align-items: center;
+    height: 100px;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+.desenvolvimento {
+    margin-top: 20px;
+
+}
+
+.inf {
+    margin-top: 10px;
+    padding: 20px;
+    background-color: black;
+    color: white;
+    border-radius: 30px;
+
+
+
+}
+
+.h2 {
+    color: black;
+
+}
+
+#fundo {
+    display: flex;
+    flex-direction: row;
+    padding: 20px;
+    gap: 10px;
+}
+
+.img {
+    width: 30px;
+    height: 30px;
+    gap: 10px;
+}
+
+.eu {
+    width: 150px;
+    height: 150px;
+    gap: 10px;
+    border-radius: 50%;
+}
+
+#estudos {
+    display: flex;
+    flex-direction: row;
+    padding: 20px;
+    gap: 15px;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: flex-start;
+  
+}
+
+#estudos p {
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+    border-radius: 8px;
+    color: black;
+    padding: 25px;
+    flex-grow: 0;
+    flex: 1 1 250px;
+    Position: relative;
+}
+
+.selo{
+    position: absolute;
+    top:10px;
+    right:10px;
+}
+
+@media (max-width: 600px)
+     {
+    header {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding: 20px;
+        gap: 20px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        gap:15px;
+    }
+
+    #inicio {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    #sobremim {
+        flex-direction: column;
+        height: auto;
+        
+    }
+
+     #estudos {
+        flex-direction: column;
+    }
+    
+    .foto img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    #inicio h1 {
+        font-size: 32px;
+    }
+
 }
